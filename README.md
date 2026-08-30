@@ -136,13 +136,13 @@
 
 ```bash
 # 本地安装已打包好的 vsix（也可以在 VSCode 扩展面板 → ... → 从 VSIX 安装）
-code --install-extension build/thief-book-turbo-0.1.2.vsix
+code --install-extension build/thief-book-turbo-0.1.3.vsix
 
 # 重新打包（--no-yarn 是因为项目有 yarn.lock 但使用 npm）
-npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.2.vsix
+npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.3.vsix
 
 # 提示：若 npm 缓存目录被锁定（EPERM），指定全新缓存目录即可：
-# npm_config_cache="C:/Users/dan/AppData/Local/Temp/npm-cache-turbo" npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.2.vsix
+# npm_config_cache="C:/Users/dan/AppData/Local/Temp/npm-cache-turbo" npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.3.vsix
 ```
 
 打包产物约 690KB，已通过 `.vscodeignore` 排除测试书籍（data/）、测试代码（test/）等，仅包含运行时依赖（iconv-lite / jschardet）与 src/。

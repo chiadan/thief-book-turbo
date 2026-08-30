@@ -36,8 +36,8 @@ node --expose-gc test/simulateUser.js        # 模拟用户会话（data/ 下全
 node --expose-gc test/benchBook.js           # 基准：默认测 data/ 下最大的测试书（已脱敏编号）
 node --expose-gc test/benchBook.js "<路径>"  # 基准：测任意 txt
 node --check src/*.js                        # 语法检查
-npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.2.vsix     # 打包 vsix（--no-yarn：项目有 yarn.lock 但用 npm）
-code --install-extension build/thief-book-turbo-0.1.2.vsix  # 本地安装 vsix
+npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.3.vsix     # 打包 vsix（--no-yarn：项目有 yarn.lock 但用 npm）
+code --install-extension build/thief-book-turbo-0.1.3.vsix  # 本地安装 vsix
 ```
 
 ## 核心架构与关键设计决策

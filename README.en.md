@@ -136,13 +136,13 @@ If auto detection still gets it wrong, you can force a specific encoding via set
 
 ```bash
 # Install a packaged vsix locally (or use Extensions view → ... → Install from VSIX)
-code --install-extension build/thief-book-turbo-0.1.2.vsix
+code --install-extension build/thief-book-turbo-0.1.3.vsix
 
 # Re-package (--no-yarn is required because the repo has yarn.lock but we use npm)
-npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.2.vsix
+npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.3.vsix
 
 # Tip: if the npm cache is locked (EPERM), point npm at a fresh cache directory:
-# npm_config_cache="C:/Users/dan/AppData/Local/Temp/npm-cache-turbo" npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.2.vsix
+# npm_config_cache="C:/Users/dan/AppData/Local/Temp/npm-cache-turbo" npx --yes @vscode/vsce package --no-yarn --out build/thief-book-turbo-0.1.3.vsix
 ```
 
 The package is about 690 KB. `.vscodeignore` keeps test books (`data/`), test code (`test/`), and the local `*.txt` files out of the package — only runtime dependencies (`iconv-lite` / `jschardet`) and `src/` are bundled.
