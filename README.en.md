@@ -185,13 +185,13 @@ node --expose-gc test/benchBook.js "D:/books/any-book.txt"
 
 | Book | Encoding | Load | Turn | Jump | Chapters | Search / bookmark / boss key / reload |
 |---|---|---|---|---|---|---|
-| test-book-01 (13.44 M) | utf-8 | 306 ms | 0.004 ms | 0.011 ms | 1148 | all OK |
+| test-book-01 (13.44 M) | utf-8 | 306 ms | 0.004 ms | 0.011 ms | 1149 | all OK |
 | test-book-02 (7.61 M) | **gbk auto** | 199 ms | 0.005 ms | 0.006 ms | 1283 | all OK (no garbled text) |
 | test-book-03 (5.38 M) | utf-8 | 100 ms | 0.006 ms | 0.013 ms | 783 | all OK |
 | test-book-05 (GBK copy) | **gbk auto** | 46 ms | 0.006 ms | 0.007 ms | 120 | all OK (no garbled text) |
 | test-book-06 | utf-8 | 35 ms | 0.003 ms | 0.014 ms | 120 | all OK |
 | test-book-04 | utf-8 | 34 ms | 0.003 ms | 0.007 ms | 120 | all OK |
-| test-book-07 (English) | utf-8 | 16 ms | 0.024 ms | 0.010 ms | 0 (no "第X章" pattern) | all OK |
+| test-book-07 (English) | utf-8 | 16 ms | 0.024 ms | 0.010 ms | 61 (Chapter/Part) | all OK |
 
 ## Performance benchmark
 

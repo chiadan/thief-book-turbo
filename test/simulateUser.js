@@ -156,7 +156,11 @@ async function simulateUser(filePath) {
   // 8. 老板键切换
   const fake = book.displayCode();
   const real = book.displayCode();
-  r.bossKeyOk = fake.includes("Run Extension") && real.includes(book.pageInfo());
+  r.bossKeyOk =
+    typeof fake === "string" &&
+    fake.length > 0 &&
+    !fake.includes(book.pageInfo()) && // 伪装不应混入正文页码
+    real.includes(book.pageInfo()); // 切回正文应带页码
 
   // 9. reload 重置
   const reloadContent = await book.reloadBook();
