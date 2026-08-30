@@ -1,0 +1,12 @@
+node_modules
+.vscode-test/
+*.vsix
+
+# 小说书籍文件（体积大，不入库）
+*.txt
+
+# WorkBuddy 项目数据（含本地工作日志等，不入库）
+.workbuddy/
+
+# 测试书籍集（含真实书名的路径清单，不入库）
+data/

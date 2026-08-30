@@ -1,0 +1,11 @@
+# 打包 vsix 时排除的文件（本地开发与测试内容不进扩展包）
+.vscode/**
+.vscode-test/**
+.workbuddy/**
+data/**
+test/**
+**/*.txt
+.npmrc
+yarn.lock
+package-lock.json
+*.vsix
