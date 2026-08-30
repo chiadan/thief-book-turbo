@@ -14,13 +14,13 @@
   "config.lineBreak.desc": "换行在状态栏中的替代符号",
   "config.currPageNumber.title": "当前页码（兼容回退）",
   "config.currPageNumber.desc": "兼容回退页码（优先使用每本书独立进度的 globalState）",
-  "command.displayCode": "老板键（工作区/Git 状态 / 正文切换）",
-  "command.getPreviousPage": "上一页",
-  "command.getNextPage": "下一页",
-  "command.getJumpingPage": "快捷翻页",
-  "command.reloadBook": "重新加载（更换书籍时使用）",
-  "command.addBookMark": "添加书签",
-  "command.showBookMarkList": "打开书签列表",
-  "command.jumpToChapter": "章节跳转（解析第X章/回/卷/节）",
-  "command.searchInBook": "全文搜索"
+  "command.displayCode": "thief-book-turbo: 老板键（工作区/Git 状态 / 正文切换）",
+  "command.getPreviousPage": "thief-book-turbo: 上一页",
+  "command.getNextPage": "thief-book-turbo: 下一页",
+  "command.getJumpingPage": "thief-book-turbo: 快捷翻页",
+  "command.reloadBook": "thief-book-turbo: 重新加载（更换书籍时使用）",
+  "command.addBookMark": "thief-book-turbo: 添加书签",
+  "command.showBookMarkList": "thief-book-turbo: 打开书签列表",
+  "command.jumpToChapter": "thief-book-turbo: 章节跳转（解析第X章/回/卷/节）",
+  "command.searchInBook": "thief-book-turbo: 全文搜索"
 }

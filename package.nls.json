@@ -14,13 +14,13 @@
   "config.lineBreak.desc": "Replacement symbol for newlines in the status bar",
   "config.currPageNumber.title": "Current page (fallback)",
   "config.currPageNumber.desc": "Fallback page number; the extension stores per-book progress in globalState first",
-  "command.displayCode": "Boss key (toggle workspace/Git status / novel)",
-  "command.getPreviousPage": "Previous page",
-  "command.getNextPage": "Next page",
-  "command.getJumpingPage": "Jump to page",
-  "command.reloadBook": "Reload (use when switching books)",
-  "command.addBookMark": "Add bookmark",
-  "command.showBookMarkList": "Open bookmark list",
-  "command.jumpToChapter": "Jump to chapter",
-  "command.searchInBook": "Full-text search"
+  "command.displayCode": "thief-book-turbo: Boss key (toggle workspace/Git status / novel)",
+  "command.getPreviousPage": "thief-book-turbo: Previous page",
+  "command.getNextPage": "thief-book-turbo: Next page",
+  "command.getJumpingPage": "thief-book-turbo: Jump to page",
+  "command.reloadBook": "thief-book-turbo: Reload (use when switching books)",
+  "command.addBookMark": "thief-book-turbo: Add bookmark",
+  "command.showBookMarkList": "thief-book-turbo: Open bookmark list",
+  "command.jumpToChapter": "thief-book-turbo: Jump to chapter",
+  "command.searchInBook": "thief-book-turbo: Full-text search"
 }
