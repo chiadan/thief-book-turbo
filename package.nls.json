@@ -1,5 +1,5 @@
 {
-  "displayName": "thief-book-turbo",
+  "displayName": "thief-book-turbo-txt",
   "description": "TXT novel reader in the VSCode status bar: multi-encoding (no garbled text), instant page-turns, low memory, bookmarks/search/chapters.",
   "config.title": "thief-book-turbo",
   "config.filePath.title": "TXT book path",
